@@ -1,0 +1,21 @@
+
+hello_arm:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001000002d8 <_main>:
+1000002d8: d2800020    	mov	x0, #0x1                ; =1
+1000002dc: 90000001    	adrp	x1, 0x100000000
+1000002e0: 910bf021    	add	x1, x1, #0x2fc
+1000002e4: d28001c2    	mov	x2, #0xe                ; =14
+1000002e8: d2800090    	mov	x16, #0x4               ; =4
+1000002ec: d4001001    	svc	#0x80
+1000002f0: d2800000    	mov	x0, #0x0                ; =0
+1000002f4: d2800030    	mov	x16, #0x1               ; =1
+1000002f8: d4001001    	svc	#0x80
+
+00000001000002fc <msg>:
+1000002fc: 6c6c6548    	ldnp	d8, d25, [x10, #-0x140]
+100000300: 5241206f    	<unknown>
+100000304: 6950204d    	ldpsw	x13, x8, [x2, #0x80]
+100000308: 21 0a       	<unknown>

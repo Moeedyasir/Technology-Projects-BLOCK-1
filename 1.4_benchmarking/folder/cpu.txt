@@ -9999,5 +9999,5 @@
 99960004
 99980001
 CPU Temperature not found
-1.5 %
-Execution time: 1.0245311670005322 seconds
+0.6 %
+Execution time: 3.358389166998677 seconds

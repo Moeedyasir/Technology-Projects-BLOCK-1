@@ -1,0 +1,60 @@
+
+main:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001000004e8 <_main>:
+1000004e8: d10083ff    	sub	sp, sp, #0x20
+1000004ec: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1000004f0: 910043fd    	add	x29, sp, #0x10
+1000004f4: 52800008    	mov	w8, #0x0                ; =0
+1000004f8: b90003e8    	str	w8, [sp]
+1000004fc: b81fc3bf    	stur	wzr, [x29, #-0x4]
+100000500: 528000a8    	mov	w8, #0x5                ; =5
+100000504: b9000be8    	str	w8, [sp, #0x8]
+100000508: b9400be8    	ldr	w8, [sp, #0x8]
+10000050c: 11000d08    	add	w8, w8, #0x3
+100000510: b90007e8    	str	w8, [sp, #0x4]
+100000514: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+100000518: f9402400    	ldr	x0, [x0, #0x48]
+10000051c: b0000001    	adrp	x1, 0x100001000 <__ZNSt3__118__constexpr_strlenB9nqe210106IcEEmPKT_+0x1c>
+100000520: 91050021    	add	x1, x1, #0x140
+100000524: 9400000a    	bl	0x10000054c <__ZNSt3__1lsB9nqe210106INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc>
+100000528: b94007e1    	ldr	w1, [sp, #0x4]
+10000052c: 940002d2    	bl	0x100001074 <_strlen+0x100001074>
+100000530: 90000001    	adrp	x1, 0x100000000 <_strlen+0x100000000>
+100000534: 91170021    	add	x1, x1, #0x5c0
+100000538: 94000017    	bl	0x100000594 <__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsB9nqe210106EPFRS3_S4_E>
+10000053c: b94003e0    	ldr	w0, [sp]
+100000540: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000544: 910083ff    	add	sp, sp, #0x20
+100000548: d65f03c0    	ret
+
+000000010000054c <__ZNSt3__1lsB9nqe210106INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc>:
+10000054c: d100c3ff    	sub	sp, sp, #0x30
+100000550: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000554: 910083fd    	add	x29, sp, #0x20
+100000558: f81f83a0    	stur	x0, [x29, #-0x8]
+10000055c: f9000be1    	str	x1, [sp, #0x10]
+100000560: f85f83a8    	ldur	x8, [x29, #-0x8]
+100000564: f90007e8    	str	x8, [sp, #0x8]
+100000568: f9400be8    	ldr	x8, [sp, #0x10]
+10000056c: f90003e8    	str	x8, [sp]
+100000570: f9400be0    	ldr	x0, [sp, #0x10]
+100000574: 940000a1    	bl	0x1000007f8 <__ZNSt3__111char_traitsIcE6lengthB9nqe210106EPKc>
+100000578: f94003e1    	ldr	x1, [sp]
+10000057c: aa0003e2    	mov	x2, x0
+100000580: f94007e0    	ldr	x0, [sp, #0x8]
+100000584: 94000024    	bl	0x100000614 <__ZNSt3__124__put_character_sequenceB9nqe210106IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m>
+100000588: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+10000058c: 9100c3ff    	add	sp, sp, #0x30
+100000590: d65f03c0    	ret
+
+0000000100000594 <__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsB9nqe210106EPFRS3_S4_E>:
+100000594: d10083ff    	sub	sp, sp, #0x20
+100000598: a9017bfd    	stp	x29, x30, [sp, #0x10]
+10000059c: 910043fd    	add	x29, sp, #0x10
+1000005a0: f90007e0    	str	x0, [sp, #0x8]
+1000005a4: f90003e1    	str	x1, [sp]
+1000005a8: f94007e0    	ldr	x0, [sp, #0x8]
+1000005ac: f94003e8    	ldr	x8, [sp]

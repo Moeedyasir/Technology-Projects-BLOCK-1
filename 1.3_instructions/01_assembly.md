@@ -53,5 +53,4 @@ objdump -d hello_arm > hello_arm.disasm.txt
 - Explain the role of `r0`, `r1`, `r2`, and `r7` in this program.
 - What does `svc #0` do on Linux/ARM?
 - Include a screenshot showing the message.
-
 ---

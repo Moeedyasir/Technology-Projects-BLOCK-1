@@ -1,0 +1,9 @@
+
+add:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001000002d8 <_main>:
+1000002d8: 528000a0    	mov	w0, #0x5                ; =5
+1000002dc: 11000c00    	add	w0, w0, #0x3
+1000002e0: d65f03c0    	ret
